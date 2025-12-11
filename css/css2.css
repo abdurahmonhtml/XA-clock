@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.continer{
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(1, 5, 48);
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.continer h2{
+  position: absolute;
+  z-index: 3;
+  top: 262px;
+  font-family: sans-serif;
+  right:440px;
+  font-weight: 700;
+  font-size: 26px;
+}
+.box-one{
+  position: absolute;
+  background: linear-gradient(to bottom,rgb(255, 217, 0) ,rgb(255, 8, 0));
+  width: 225px;
+  height: 225px;
+  top: 100px;
+  right: 325px;
+  border-radius: 15px;
+}
+.box-two{
+  background: linear-gradient(to top,blue, aqua);
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  bottom: 100px;
+  left: 325px;
+}
+.clock-main{
+  display: flex;
+  gap: 20px;
+  width: 525px;
+  height: 215px;
+  border-radius: 25px;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(71, 70, 71, 0.171);
+  /* background-color: transparent; */
+  backdrop-filter: blur(8.5px);
+  z-index: 2;
+  font-family: sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  box-shadow: 3px 5px 7px 3px rgba(0, 0, 0, 0.322)
+}
+.nomber{
+  width:90px;
+  background-color: rgba(71, 70, 71, 0.171);
+  height:90px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(8.5px);
+  padding: 10px 0 0 1px;
+}
+.nomber:nth-child(5){
+  color: gold;
+}
