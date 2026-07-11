@@ -4,6 +4,8 @@
     box-sizing: border-box;
 }
 .continer{
+  position: relative;
+  overflow: hidden;
   display: flex;
   width: 100%;
   height: 100vh;
@@ -13,22 +15,12 @@
   color: white;
   user-select: none;
 }
-.continer h2{
-  position: absolute;
-  z-index: 3;
-  top: 262px;
-  font-family: sans-serif;
-  right:440px;
-  font-weight: 700;
-  font-size: 26px;
-}
 .box-one{
   position: absolute;
   background: linear-gradient(to bottom,rgb(255, 217, 0) ,rgb(255, 8, 0));
   width: 225px;
   height: 225px;
-  top: 100px;
-  right: 325px;
+  transform: translate(210px, -120px);
   border-radius: 15px;
 }
 .box-two{
@@ -37,8 +29,7 @@
   width: 200px;
   height: 200px;
   border-radius: 15px;
-  bottom: 100px;
-  left: 325px;
+  transform: translate(-210px, 120px);
 }
 .clock-main{
   display: flex;
@@ -68,4 +59,38 @@
 }
 .nomber:nth-child(5){
   color: gold;
+}
+
+#period{
+  align-self: flex-start;
+  margin-top: 48px;
+  font-size: 24px;
+}
+
+@media (max-width: 640px){
+  .clock-main{
+    gap: 8px;
+    width: calc(100% - 32px);
+    height: 160px;
+    font-size: clamp(30px, 10vw, 48px);
+  }
+
+  .nomber{
+    width: clamp(58px, 20vw, 82px);
+    height: 76px;
+    padding-top: 10px;
+  }
+
+  #period{
+    margin-top: 44px;
+    font-size: 16px;
+  }
+
+  .box-one{
+    transform: translate(130px, -120px);
+  }
+
+  .box-two{
+    transform: translate(-130px, 120px);
+  }
 }
