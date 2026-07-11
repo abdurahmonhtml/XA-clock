@@ -1,27 +1,18 @@
-let hours = document.getElementById("hour")
-let min = document.getElementById("min")
-let sec = document.getElementById("sec")
-let day = document.querySelector("h2")
+const hours = document.getElementById("hour");
+const minutes = document.getElementById("min");
+const seconds = document.getElementById("sec");
+const period = document.getElementById("period");
 
 function time() {
-    hours.textContent = 
-    new Date().getHours() < 10 
-    ? "0" + new Date().getHours() 
-    :new Date().getHours();
-    min.textContent = 
-    new Date().getMinutes() < 10 
-    ? "0" + new Date().getMinutes() 
-    :new Date().getMinutes();
-    sec.textContent = 
-    new Date().getSeconds() < 10 
-    ? "0" + new Date().getSeconds() 
-    :new Date().getSeconds();
-    if(new Date().getHours() >= 12){
-        day.textContent = "PM"
-    }
-    else if(new Date().getHours() < 12){
-        day.textContent = "AM"
-    }
+    const now = new Date();
+    const hour24 = now.getHours();
+    const hour12 = hour24 % 12 || 12;
+
+    hours.textContent = String(hour12).padStart(2, "0");
+    minutes.textContent = String(now.getMinutes()).padStart(2, "0");
+    seconds.textContent = String(now.getSeconds()).padStart(2, "0");
+    period.textContent = hour24 >= 12 ? "PM" : "AM";
 }
 
+time();
 setInterval(time, 1000);

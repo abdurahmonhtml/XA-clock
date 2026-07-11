@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clock</title>
+    <title>Digital soat</title>
     <link rel="stylesheet" href="css2.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="continer">
-        <div class="box-one"></div>
-        <div class="clock-main">
+    <main class="continer">
+        <div class="box-one" aria-hidden="true"></div>
+        <div class="clock-main" aria-label="Joriy vaqt">
             <div id="hour" class="nomber">00</div>
             <div  class="drop">:</div>
             <div id="min" class="nomber">00</div>
             <div  class="drop">:</div>
             <div id="sec" class="nomber">00</div>
+            <span id="period">AM</span>
         </div>
-        <div class="box-two"></div>
-        <h2>AM</h2>
-    </div>
+        <div class="box-two" aria-hidden="true"></div>
+    </main>
 </body>
-<script src="script.js"></script>
 </html>
